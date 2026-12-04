@@ -1,0 +1,7 @@
+{
+  "name": "usage-audit",
+  "version": "0.1.0",
+  "description": "/usage-audit: where your Claude usage went in the last 7 days, your top 3 leaks and how to fix each. Works in the desktop app and the terminal. Free, reads your chat files on this computer",
+  "author": { "name": "WeAreNoCode" },
+  "types": "./types/index.d.ts"
+}

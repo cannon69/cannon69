@@ -1,0 +1,10 @@
+{
+  "name": "credit-saver-pack",
+  "owner": { "name": "Christian Peverelli, WeAreNoCode" },
+  "plugins": [
+    { "name": "usage-audit", "source": "./usage-audit" },
+    { "name": "effort-picker", "source": "./effort-picker" },
+    { "name": "handoff", "source": "./handoff" },
+    { "name": "usage-meter", "source": "./usage-meter" }
+  ]
+}

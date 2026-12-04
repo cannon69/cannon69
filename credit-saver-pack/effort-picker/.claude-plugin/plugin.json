@@ -1,0 +1,7 @@
+{
+  "name": "effort-picker",
+  "version": "0.2.0",
+  "description": "Suggests the effort for each message you send (low for quick back-and-forth, high when a mistake could cost you, xhigh for long jobs you hand off) and tips you when another model fits better",
+  "author": { "name": "WeAreNoCode" },
+  "types": "./types/index.d.ts"
+}

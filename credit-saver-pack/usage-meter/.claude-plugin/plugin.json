@@ -1,0 +1,7 @@
+{
+  "name": "usage-meter",
+  "version": "0.1.1",
+  "description": "One line above the chat: how full this chat is, how much of your limits is left, whether the chat is still warm, and a warning before a message to a cold chat",
+  "author": { "name": "WeAreNoCode" },
+  "types": "./types/index.d.ts"
+}
