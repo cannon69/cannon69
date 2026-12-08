@@ -44,7 +44,14 @@
     font-size: 7.5pt; letter-spacing: .22em; text-transform: uppercase;
     font-weight: 700; color: #2b3324;
   }
+  .top { justify-content: flex-start; gap: 0.1in; align-items: center; width: 4.3in; }
+  .top .rule { flex: 1; height: 1px; background: #a8843f; }
   .top .event { color: #8a6a2c; }
+  .emblem {
+    position: absolute; top: 0.15in; right: 0.22in;
+    width: 1.42in; height: 1.42in; z-index: 2;
+    filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.25));
+  }
   .title {
     margin-top: 0.08in;
     font-family: "Inter Display", "Inter", sans-serif;
@@ -106,17 +113,19 @@
   .stub .sub { font-size: 7pt; margin-top: 0.12in; line-height: 1.3; color: #e6dfcc; }
   .stub .sfield { margin-top: 0.13in; font-size: 6pt; letter-spacing: .14em; text-transform: uppercase; color: #c9a85e; font-weight: 600; }
   .stub .sfield .line { border-bottom: 1px solid #c9a85e; height: 0.19in; }
-  .stub .keep { margin-top: auto; font-size: 5.6pt; letter-spacing: .14em; text-transform: uppercase; color: #9aa08c; }
+  .stub .stubmark { margin-top: auto; display: flex; align-items: center; gap: 0.08in; }
+  .stub .stubmark img { width: 0.55in; height: 0.55in; }
+  .stub .stubmark span { font-size: 7pt; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #c9a85e; line-height: 1.25; }
+  .stub .keep { margin-top: 0.08in; font-size: 5.6pt; letter-spacing: .14em; text-transform: uppercase; color: #9aa08c; }
 </style>
 </head>
 <body>
   <div class="voucher">
     <section class="main">
-      <div class="target"></div>
       <div class="top">
-        <span>Middletown Sportsman Club</span>
-        <span class="event">22LR Challenge · Giveaway</span>
+        <span>Middletown Sportsman Club</span><span class="rule"></span><span class="event">Official Giveaway</span>
       </div>
+      <img class="emblem" src="msc-22lr-emblem.svg" alt="Middletown Sportsman Club 22LR Challenge emblem">
 
       <h1 class="title">Prize <span>Voucher</span></h1>
 
@@ -147,6 +156,7 @@
       <div class="sub">Mini Beast Ti Suppressor<br>22LR Challenge Giveaway</div>
       <div class="sfield"><div class="line"></div>Winner</div>
       <div class="sfield"><div class="line"></div>Phone / email</div>
+      <div class="stubmark"><img src="msc-22lr-emblem.svg" alt=""><span>22LR<br>Challenge</span></div>
       <div class="keep">Club copy · retain stub</div>
     </aside>
   </div>
